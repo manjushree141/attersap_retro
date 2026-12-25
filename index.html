@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtterSap — Simple AI Automation for Small Businesses</title>
+  <meta name="description" content="AtterSap automates everyday busywork for small and mid-size businesses—no IT team or big budget required. Connect Gmail, Google Sheets, QuickBooks/Xero, and WhatsApp starting at $490.">
+  <meta name="theme-color" content="#FFF6DF">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <div class="top-ticker">
+    QUICK WINS FROM $490 &middot; NO IT TEAM REQUIRED &middot; PLUGS INTO GMAIL, SHEETS, QUICKBOOKS/XERO &amp; WHATSAPP
+  </div>
+
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="1" width="12" height="14" fill="#15152E"/>
+          <rect x="3" y="2" width="10" height="12" fill="#FFD000"/>
+          <rect x="5" y="4" width="6" height="4" fill="#22D3EE"/>
+          <rect x="5" y="10" width="6" height="4" fill="#FF4D2E"/>
+          <rect x="6" y="5" width="2" height="2" fill="#15152E"/>
+          <rect x="9" y="5" width="2" height="2" fill="#15152E"/>
+        </svg>
+        <span>ATTER<span class="brand-accent">SAP</span></span>
+        <span class="brand-badge">NO IT</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#tools">Power-Ups</a></li>
+          <li><a href="#method">Method</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#score">Results</a></li>
+          <li><a href="#estimator">Estimator</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="px-btn px-btn--gold px-btn--sm nav-cta-desktop" href="#contact">START &middot; $490 &rarr;</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">MENU</button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile" hidden>
+      <a href="#tools">Power-Ups</a>
+      <a href="#method">Method</a>
+      <a href="#services">Services</a>
+      <a href="#score">Results</a>
+      <a href="#estimator">$490+ Estimator</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="drawer-cta">Start from $490 &rarr;</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">PLAYER 1: SMALL BUSINESS &middot; NO IT TEAM NEEDED</span>
+          <h1 id="hero-heading" tabindex="-1">Stop playing <span class="hl">copy-paste</span> all week.</h1>
+          <p class="hero-sub">
+            AtterSap turns boring busywork&mdash;replying to leads, typing PDFs, quoting jobs&mdash;into simple automations inside the tools you already use. Start with one Quick Win from <strong>$490</strong>.
+          </p>
+          <div class="hero-ctas">
+            <a class="px-btn px-btn--coral" href="#tools">PICK A POWER-UP &rarr;</a>
+            <a class="px-btn px-btn--white" href="#estimator">ESTIMATE MY WIN ($490+)</a>
+          </div>
+          <div class="cartridge-row">
+            <span class="cart-label">Plugs into:</span>
+            <span class="cart">GMAIL</span>
+            <span class="cart">GOOGLE SHEETS</span>
+            <span class="cart">QUICKBOOKS / XERO</span>
+            <span class="cart">WHATSAPP</span>
+          </div>
+        </div>
+
+        <figure class="cabinet" id="cabinet">
+          <div class="cabinet-top">
+            <span id="cabinetLevel">STAGE 01: INVOICE RUSH</span>
+            <span class="cabinet-hearts" id="cabinetHearts">&#9829; &#9829; &#9829; STAMINA</span>
+          </div>
+          <div class="screen">
+            <canvas
+              id="arcadeCanvas"
+              class="arcade-canvas"
+              width="320"
+              height="200"
+              role="img"
+              aria-label="8-bit animation: Sam, a small-business plumber in a plain red cap and blue overalls, tries to swat waves of flying PDFs and invoices until he gets tired, then Atter-Bot flies in to zap every bill into synced green records and clear the screen."
+            ></canvas>
+          </div>
+          <figcaption class="cabinet-bar">
+            <span class="cabinet-stat" id="cabinetStat" aria-live="off">SAM TRIES TO KEEP UP BY HAND...</span>
+            <div class="cabinet-controls">
+              <button type="button" class="ctrl-btn active" id="toggleAnimBtn">PAUSE</button>
+              <button type="button" class="ctrl-btn" id="replayAnimBtn">REPLAY</button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. POWER-UPS -->
+    <section class="section" id="tools">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 / POWER-UP CARDS</span>
+            <h2>Pick one tool. Start small.</h2>
+          </div>
+          <p>Click any Power-Up to equip and inspect it. No big IT overhaul&mdash;just plug in one practical fix inside your existing apps.</p>
+        </div>
+
+        <div class="cards-grid" id="powerCardsGrid">
+          <article class="power-card is-equipped" data-tool="chatty">
+            <div class="card-top card-top--cyan">
+              <span class="card-lvl">LVL 1 &middot; BOT</span>
+              <svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="2" y="3" width="12" height="8" fill="#15152E"/>
+                <rect x="3" y="4" width="10" height="6" fill="#FFFFFF"/>
+                <rect x="4" y="11" width="3" height="2" fill="#15152E"/>
+                <rect x="5" y="6" width="2" height="2" fill="#FF4D2E"/>
+                <rect x="8" y="6" width="2" height="2" fill="#FF4D2E"/>
+                <rect x="11" y="6" width="1" height="2" fill="#FF4D2E"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>Chatty</h3>
+              <p>Replies to website &amp; WhatsApp leads in seconds and books qualified calls on your calendar 24/7.</p>
+              <div class="card-foot">
+                <span>$490 SETUP</span>
+                <button type="button" class="equip-btn" data-tool="chatty" aria-pressed="true">EQUIPPED</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="power-card" data-tool="docuextract">
+            <div class="card-top card-top--gold">
+              <span class="card-lvl">LVL 1 &middot; PDF</span>
+              <svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="3" y="2" width="10" height="12" fill="#15152E"/>
+                <rect x="4" y="3" width="8" height="10" fill="#FFFFFF"/>
+                <rect x="5" y="5" width="6" height="1" fill="#15152E"/>
+                <rect x="5" y="7" width="6" height="1" fill="#1E5EFF"/>
+                <rect x="5" y="9" width="4" height="1" fill="#15152E"/>
+                <rect x="5" y="11" width="6" height="1" fill="#10E89B"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>DocuExtract</h3>
+              <p>Reads PDF invoices, receipts, and forms, then types totals cleanly into QuickBooks, Xero, or Google Sheets.</p>
+              <div class="card-foot">
+                <span>$490 SETUP</span>
+                <button type="button" class="equip-btn" data-tool="docuextract" aria-pressed="false">EQUIP</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="power-card" data-tool="quotecalc">
+            <div class="card-top card-top--mint">
+              <span class="card-lvl">LVL 2 &middot; $$$</span>
+              <svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="4" y="2" width="8" height="12" fill="#15152E"/>
+                <rect x="5" y="3" width="6" height="10" fill="#FFFFFF"/>
+                <rect x="6" y="4" width="4" height="2" fill="#FFD000"/>
+                <rect x="6" y="7" width="1" height="1" fill="#15152E"/>
+                <rect x="9" y="7" width="1" height="1" fill="#15152E"/>
+                <rect x="6" y="9" width="1" height="1" fill="#15152E"/>
+                <rect x="9" y="9" width="1" height="1" fill="#FF4D2E"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>Quote Calc</h3>
+              <p>Turns your pricing rules into instant, mistake-free estimates so customers never wait days for a number.</p>
+              <div class="card-foot">
+                <span>$590 SETUP</span>
+                <button type="button" class="equip-btn" data-tool="quotecalc" aria-pressed="false">EQUIP</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="power-card" data-tool="privatedocs">
+            <div class="card-top card-top--magenta">
+              <span class="card-lvl">LVL 2 &middot; Q&amp;A</span>
+              <svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="3" y="2" width="10" height="12" fill="#15152E"/>
+                <rect x="4" y="3" width="8" height="7" fill="#FFFFFF"/>
+                <rect x="5" y="5" width="6" height="3" fill="#22D3EE"/>
+                <rect x="5" y="11" width="6" height="2" fill="#FFD000"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>Private Docs</h3>
+              <p>Your staff asks a question and gets instant answers from your manuals&mdash;without sharing data publicly.</p>
+              <div class="card-foot">
+                <span>$690 SETUP</span>
+                <button type="button" class="equip-btn" data-tool="privatedocs" aria-pressed="false">EQUIP</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tool-inspector" id="toolInspector" aria-live="polite">
+          <div class="inspector-main">
+            <span class="inspector-badge" id="inspectorBadge">EQUIPPED: CHATTY</span>
+            <h3 id="inspectorTitle">Chatty &mdash; Instant Lead Reply &amp; Booking</h3>
+            <p id="inspectorDesc">Answers website forms and WhatsApp inquiries in under 15 seconds, asks 2&ndash;3 qualifying questions, and drops booked jobs straight onto your calendar and Google Sheet.</p>
+          </div>
+          <div class="inspector-meta">
+            <div>
+              <span class="meta-label">PLUGS INTO</span>
+              <strong id="inspectorApps">WhatsApp &middot; Gmail &middot; Sheets</strong>
+            </div>
+            <div>
+              <span class="meta-label">TYPICAL SAVE</span>
+              <strong id="inspectorSave">6&ndash;10 hrs / wk</strong>
+            </div>
+            <button type="button" class="px-btn px-btn--gold px-btn--sm" id="sendToolToEstimator">ADD TO ESTIMATOR &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. METHOD -->
+    <section class="section" id="method">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 / THE ATTERSAP METHOD</span>
+            <h2>Four plain-English levels. Zero IT stress.</h2>
+          </div>
+          <p>Built for busy owners and office managers. You tell us what eats your week; we wire it up inside your current apps.</p>
+        </div>
+
+        <ol class="method-grid">
+          <li class="method-card">
+            <span class="step-chip step-chip--cyan">LEVEL 01</span>
+            <h3>20-Min Workflow Check</h3>
+            <p>Show us the messy inbox, PDF supplier bill, or spreadsheet you copy-paste every week. No tech jargon or long discovery decks.</p>
+          </li>
+          <li class="method-card">
+            <span class="step-chip step-chip--gold">LEVEL 02</span>
+            <h3>Pick One Fixed Quick Win</h3>
+            <p>We scope one clear automation starting at <strong>$490 one-time</strong>. You see the exact price, apps connected, and finish line before we start.</p>
+          </li>
+          <li class="method-card">
+            <span class="step-chip step-chip--mint">LEVEL 03</span>
+            <h3>Plug In &amp; Test Together</h3>
+            <p>We connect Gmail, Google Sheets, QuickBooks/Xero, or WhatsApp and test with real invoices and leads until every edge case behaves.</p>
+          </li>
+          <li class="method-card">
+            <span class="step-chip step-chip--coral">LEVEL 04</span>
+            <h3>Handoff &amp; 30-Day Backup</h3>
+            <p>Your staff gets a 20-minute plain-English walkthrough, a one-page cheat sheet, and 30 days of direct support included.</p>
+          </li>
+        </ol>
+
+        <div class="guarantee-strip">
+          <span class="guarantee-pill">NO MONTHLY RETAINER REQUIRED</span>
+          <span class="guarantee-pill">NO NEW DASHBOARD TO LEARN</span>
+          <span class="guarantee-pill">YOU OWN YOUR WORKFLOWS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICES & INTEGRATIONS -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 / SERVICES &amp; INTEGRATIONS</span>
+            <h2>Modest budgets welcome.</h2>
+          </div>
+          <p>Start with one affordable Quick Win, prove the hours saved, and only add more when it pays for itself.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-head service-head--gold">
+              <span class="service-tag">MOST POPULAR</span>
+              <h3>Single Quick Win</h3>
+              <div class="service-price">$490&ndash;$690 <span>one-time</span></div>
+            </div>
+            <div class="service-body">
+              <p>One focused Power-Up (Chatty, DocuExtract, Quote Calc, or Private Docs) wired into up to two of your everyday tools.</p>
+              <ul class="check-list">
+                <li>Live in 5&ndash;7 business days</li>
+                <li>20-min plain-English team walkthrough</li>
+                <li>30 days of post-launch tweaks &amp; support</li>
+              </ul>
+              <a class="px-btn px-btn--white px-btn--sm" href="#estimator">CONFIGURE QUICK WIN &rarr;</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head service-head--cyan">
+              <span class="service-tag">SAVE $100</span>
+              <h3>Two-Tool Combo</h3>
+              <div class="service-price">$890&ndash;$1,190 <span>one-time</span></div>
+            </div>
+            <div class="service-body">
+              <p>Pair two Power-Ups so data flows end-to-end&mdash;for example, Chatty qualifies a WhatsApp lead and Quote Calc sends the price.</p>
+              <ul class="check-list">
+                <li>Automatic $100 multi-tool discount</li>
+                <li>Connects 2&ndash;4 core business apps</li>
+                <li>Shared clean Google Sheet or CRM log</li>
+              </ul>
+              <a class="px-btn px-btn--gold px-btn--sm" href="#estimator">BUILD COMBO &rarr;</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head service-head--mint">
+              <span class="service-tag">GROWING TEAMS</span>
+              <h3>Custom Office Flow</h3>
+              <div class="service-price">Fixed Quote <span>upfront</span></div>
+            </div>
+            <div class="service-body">
+              <p>Multi-step office automation across job intake, quoting, supplier bills, QuickBooks/Xero sync, and WhatsApp job updates.</p>
+              <ul class="check-list">
+                <li>Fixed-price scope before any work starts</li>
+                <li>Built for 5&ndash;50 person SMB operations</li>
+                <li>Zero hourly billing surprises</li>
+              </ul>
+              <a class="px-btn px-btn--white px-btn--sm" href="#contact">ASK ABOUT CUSTOM &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="stack-panel">
+          <div class="stack-panel-head">
+            <h3>Plugs right into the tools your team already opens every morning</h3>
+            <span>ZERO MIGRATION NEEDED</span>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-item">
+              <div class="stack-name">GMAIL</div>
+              <p>Auto-sort inquiries, extract PDF attachments, and draft ready-to-send replies in your own tone.</p>
+            </div>
+            <div class="stack-item">
+              <div class="stack-name">GOOGLE SHEETS</div>
+              <p>Turn messy emails, receipts, and quotes into tidy rows with formulas and daily summaries.</p>
+            </div>
+            <div class="stack-item">
+              <div class="stack-name">QUICKBOOKS / XERO</div>
+              <p>Push clean vendor bills, line items, and approved customer quotes without manual re-typing.</p>
+            </div>
+            <div class="stack-item">
+              <div class="stack-name">WHATSAPP</div>
+              <p>Reply to customers in seconds, collect job photos, and send appointment or quote reminders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HIGH SCORE CASE STUDY -->
+    <section class="section" id="score">
+      <div class="wrap">
+        <div class="scoreboard">
+          <div>
+            <span class="section-kicker">04 / HIGH SCORE CASE STUDY</span>
+            <h2 class="score-title">20 hours a week, reclaimed.</h2>
+            <p class="score-copy">
+              A 12-person local plumbing &amp; home-service team used to spend 20 hrs/wk copying website leads and PDF supplier bills into Google Sheets and QuickBooks. One AtterSap Quick Win setup took manual copy-paste to zero.
+            </p>
+            <div class="meter-group">
+              <div class="meter-row">
+                <span>BEFORE</span>
+                <div class="meter-track"><div class="meter-fill bad"></div></div>
+                <span>20h / wk</span>
+              </div>
+              <div class="meter-row">
+                <span>AFTER</span>
+                <div class="meter-track"><div class="meter-fill good"></div></div>
+                <span>0h / wk</span>
+              </div>
+            </div>
+            <div class="score-stats">
+              <div class="score-stat">
+                <strong>45 SEC</strong>
+                <span>Avg lead reply</span>
+              </div>
+              <div class="score-stat">
+                <strong>6 DAYS</strong>
+                <span>Setup to live</span>
+              </div>
+              <div class="score-stat">
+                <strong>WEEK 1</strong>
+                <span>Payback reached</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-box">
+            <span class="section-kicker cta-kicker">STARTER QUEST</span>
+            <div class="big-price">$490 <span>ONE-TIME</span></div>
+            <p>Includes setup inside your current apps, a 20-min plain-English team walkthrough, and 30 days of direct support.</p>
+            <a class="px-btn px-btn--gold" href="#contact">BOOK FREE 20-MIN CHECK &rarr;</a>
+            <a class="px-btn px-btn--white px-btn--sm" href="#estimator">TRY THE $490+ ESTIMATOR</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. $490+ ESTIMATOR -->
+    <section class="section" id="estimator">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 / $490+ ESTIMATOR</span>
+            <h2>Price your Quick Win in 15 seconds.</h2>
+          </div>
+          <p>Toggle the tools and apps you need. Pick two or more Power-Ups to unlock an automatic $100 bundle discount.</p>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="est-controls">
+            <fieldset class="est-group">
+              <legend>1. Choose your Power-Up(s)</legend>
+              <div class="est-options est-options--2col">
+                <label class="est-tile" for="est-chatty">
+                  <input type="checkbox" id="est-chatty" name="est_tool" value="chatty" data-price="490" data-hours="6" checked>
+                  <span class="est-tile-body">
+                    <strong>Chatty</strong>
+                    <span>WhatsApp &amp; web lead bot</span>
+                    <em>$490</em>
+                  </span>
+                </label>
+
+                <label class="est-tile" for="est-docuextract">
+                  <input type="checkbox" id="est-docuextract" name="est_tool" value="docuextract" data-price="490" data-hours="7">
+                  <span class="est-tile-body">
+                    <strong>DocuExtract</strong>
+                    <span>PDF bills &rarr; Sheets / QB</span>
+                    <em>$490</em>
+                  </span>
+                </label>
+
+                <label class="est-tile" for="est-quotecalc">
+                  <input type="checkbox" id="est-quotecalc" name="est_tool" value="quotecalc" data-price="590" data-hours="5">
+                  <span class="est-tile-body">
+                    <strong>Quote Calc</strong>
+                    <span>Instant rule-based quotes</span>
+                    <em>$590</em>
+                  </span>
+                </label>
+
+                <label class="est-tile" for="est-privatedocs">
+                  <input type="checkbox" id="est-privatedocs" name="est_tool" value="privatedocs" data-price="690" data-hours="4">
+                  <span class="est-tile-body">
+                    <strong>Private Docs</strong>
+                    <span>Private staff Q&amp;A helper</span>
+                    <em>$690</em>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="est-group">
+              <legend>2. Apps to plug into (first 2 included)</legend>
+              <div class="est-options est-options--2col">
+                <label class="est-chip" for="app-gmail">
+                  <input type="checkbox" id="app-gmail" name="est_app" value="Gmail" checked>
+                  <span>Gmail</span>
+                </label>
+                <label class="est-chip" for="app-sheets">
+                  <input type="checkbox" id="app-sheets" name="est_app" value="Google Sheets" checked>
+                  <span>Google Sheets</span>
+                </label>
+                <label class="est-chip" for="app-qb">
+                  <input type="checkbox" id="app-qb" name="est_app" value="QuickBooks / Xero">
+                  <span>QuickBooks / Xero</span>
+                </label>
+                <label class="est-chip" for="app-whatsapp">
+                  <input type="checkbox" id="app-whatsapp" name="est_app" value="WhatsApp">
+                  <span>WhatsApp</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="est-group">
+              <legend>3. Weekly busywork volume</legend>
+              <div class="est-options est-options--3col">
+                <label class="est-chip" for="vol-light">
+                  <input type="radio" id="vol-light" name="est_volume" value="light" data-extra="0" data-mult="0.8">
+                  <span>Light (&lt;5h/wk)</span>
+                </label>
+                <label class="est-chip" for="vol-busy">
+                  <input type="radio" id="vol-busy" name="est_volume" value="busy" data-extra="0" data-mult="1" checked>
+                  <span>Busy (5&ndash;15h/wk)</span>
+                </label>
+                <label class="est-chip" for="vol-heavy">
+                  <input type="radio" id="vol-heavy" name="est_volume" value="heavy" data-extra="150" data-mult="1.5">
+                  <span>Heavy (15h+/wk)</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="receipt-card" aria-live="polite">
+            <div class="receipt-top">
+              <span>ARCADE ESTIMATE</span>
+              <span id="estDelivery">5&ndash;7 DAYS</span>
+            </div>
+            <div class="receipt-price-row">
+              <span class="receipt-label">ESTIMATED ONE-TIME SETUP</span>
+              <div class="receipt-total" id="estTotal">$490</div>
+            </div>
+            <div class="receipt-hours">
+              <span>ESTIMATED TIME SAVED</span>
+              <strong id="estHours">5&ndash;8 hrs / week</strong>
+            </div>
+
+            <ul class="receipt-lines" id="estBreakdown">
+              <li><span>Chatty setup</span><span>$490</span></li>
+              <li><span>2 app connections included</span><span>$0</span></li>
+            </ul>
+
+            <p class="receipt-note">Fixed one-time price confirmed on your free 20-min workflow check. No retainer required.</p>
+            <button type="button" class="px-btn px-btn--coral receipt-cta" id="applyEstimateBtn">
+              LOCK IN THIS ESTIMATE &rarr;
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">06 / FAQ</span>
+            <h2>Plain answers. No buzzwords.</h2>
+          </div>
+          <div class="faq-head-actions">
+            <button
+              type="button"
+              class="px-btn px-btn--white px-btn--sm"
+              id="faqToggleAll"
+              aria-expanded="false"
+            >
+              <span class="expand-label">EXPAND ALL</span>
+              <span class="collapse-label">COLLAPSE ALL</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <details>
+            <summary>Do we need an IT person or developer on staff?</summary>
+            <div class="faq-answer">
+              <p>No&mdash;that&rsquo;s exactly who AtterSap is built for. We handle 100% of the setup inside the apps you already use, test everything with you on real jobs, and leave your team with a 20-minute plain-English walkthrough.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How can a real automation start at just $490?</summary>
+            <div class="faq-answer">
+              <p>Instead of pitching a bloated 6-month software project, we target one clear Quick Win bottleneck&mdash;like reading PDF invoices or replying to WhatsApp leads&mdash;using proven building blocks delivered in under a week.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will we have to switch away from QuickBooks, Xero, Gmail, or Sheets?</summary>
+            <div class="faq-answer">
+              <p>Never. Your team keeps working inside Gmail, Google Sheets, QuickBooks/Xero, and WhatsApp. AtterSap runs quietly in the background so nobody has to learn a complicated new system.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is our company data safe, especially with Private Docs?</summary>
+            <div class="faq-answer">
+              <p>Yes. Your SOPs, price lists, and customer records stay inside your own private workspace and connected business accounts. We never publish your documents or use your private company files to train public AI models.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Are there hidden monthly retainers or lock-in contracts?</summary>
+            <div class="faq-answer">
+              <p>No lock-in contracts and no mandatory monthly retainer. You pay a one-time setup fee starting at $490. If a workflow uses metered AI or messaging credits, you pay those tiny direct usage pennies yourself&mdash;we estimate them upfront.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What happens if our workflow changes or something breaks after launch?</summary>
+            <div class="faq-answer">
+              <p>Every Quick Win includes 30 days of direct email/WhatsApp support and adjustment tweaks after launch. Need a new feature later? Just book another small Quick Win when you&rsquo;re ready.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT FORM -->
+    <section class="section section--last" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">07 / START YOUR QUICK WIN</span>
+            <h2>Book a free 20-min workflow check.</h2>
+          </div>
+          <p>Tell us what busywork slows your week down. We reply within 1 business day in plain English.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <div class="contact-card">
+              <span class="contact-card-tag">DIRECT LINE</span>
+              <h3>Email AtterSap directly</h3>
+              <p>Prefer regular email? Send us a quick note about your weekly copy-paste pain.</p>
+              <div class="email-box">
+                <a href="mailto:contact@attersap.com" class="email-link">contact@attersap.com</a>
+                <button type="button" class="ctrl-btn" id="copyEmailBtn">COPY</button>
+              </div>
+              <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="contact-card contact-card--warm">
+              <span class="contact-card-tag">WHAT YOU GET</span>
+              <ul class="check-list">
+                <li>20-minute screen-share workflow check (free)</li>
+                <li>Honest recommendation&mdash;even if a $0 spreadsheet fix beats AI</li>
+                <li>Fixed-price quote starting from $490 one-time</li>
+              </ul>
+            </div>
+
+            <div class="attached-estimate" id="attachedEstimateBox" hidden>
+              <div class="attached-head">
+                <span>ATTACHED ESTIMATE</span>
+                <button type="button" class="ctrl-btn" id="clearEstimateBtn">CLEAR</button>
+              </div>
+              <p id="attachedEstimateText"></p>
+            </div>
+          </aside>
+
+          <div class="contact-form-wrap">
+            <form id="contactForm" action="mailto:contact@attersap.com" method="post" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    data-error="err-name"
+                    placeholder="e.g. Sam Rivera"
+                  >
+                  <div class="error-msg" id="err-name">
+                    <span role="img" aria-label="Error">!</span> Please enter your name.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contact-email">Work email <span class="req" aria-hidden="true">*</span></label>
+                  <span class="field-hint" id="hint-email">Format: you@company.com</span>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    required
+                    aria-describedby="hint-email"
+                    data-error="err-email"
+                    placeholder="you@company.com"
+                  >
+                  <div class="error-msg" id="err-email">
+                    <span role="img" aria-label="Error">!</span> Enter an email address in the format you@company.com.
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-company">Business name (optional)</label>
+                <input
+                  type="text"
+                  id="contact-company"
+                  name="company"
+                  autocomplete="organization"
+                  placeholder="e.g. Rivera Plumbing &amp; Heating"
+                >
+              </div>
+
+              <fieldset class="field-group">
+                <legend>Which apps do you already use?</legend>
+                <div class="form-apps">
+                  <label class="est-chip" for="form-gmail">
+                    <input type="checkbox" id="form-gmail" name="apps" value="Gmail">
+                    <span>Gmail</span>
+                  </label>
+                  <label class="est-chip" for="form-sheets">
+                    <input type="checkbox" id="form-sheets" name="apps" value="Google Sheets">
+                    <span>Google Sheets</span>
+                  </label>
+                  <label class="est-chip" for="form-qb">
+                    <input type="checkbox" id="form-qb" name="apps" value="QuickBooks / Xero">
+                    <span>QuickBooks / Xero</span>
+                  </label>
+                  <label class="est-chip" for="form-whatsapp">
+                    <input type="checkbox" id="form-whatsapp" name="apps" value="WhatsApp">
+                    <span>WhatsApp</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="field">
+                <label for="contact-message">What repetitive work slows your week down? <span class="req" aria-hidden="true">*</span></label>
+                <span class="field-hint" id="hint-message">A couple sentences is plenty (minimum 10 characters).</span>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  minlength="10"
+                  required
+                  aria-describedby="hint-message"
+                  data-error="err-message"
+                  placeholder="Example: We get 30 PDF supplier bills a week and type them into QuickBooks by hand..."
+                ></textarea>
+                <div class="error-msg" id="err-message">
+                  <span role="img" aria-label="Error">!</span> Please tell us a little about the task you want automated (at least 10 characters).
+                </div>
+              </div>
+
+              <input type="hidden" id="contact-estimate-input" name="estimate" value="">
+
+              <div class="form-actions">
+                <button type="submit" class="px-btn px-btn--coral" id="submitContactBtn">REQUEST FREE 20-MIN CHECK &rarr;</button>
+                <span class="form-safe-note">Or email <a href="mailto:contact@attersap.com">contact@attersap.com</a></span>
+              </div>
+            </form>
+
+            <div class="contact-success" id="contactSuccess" hidden tabindex="-1">
+              <span class="success-badge">QUEST READY!</span>
+              <h3>Your message is ready to send to AtterSap.</h3>
+              <p id="successSummary"></p>
+              <div class="success-actions">
+                <a class="px-btn px-btn--gold" id="mailtoLaunchBtn" href="mailto:contact@attersap.com">OPEN IN EMAIL APP &rarr;</a>
+                <button type="button" class="px-btn px-btn--white px-btn--sm" id="copySummaryBtn">COPY MESSAGE</button>
+                <button type="button" class="ctrl-btn" id="resetContactBtn">EDIT / NEW NOTE</button>
+              </div>
+              <p class="copy-feedback" id="summaryCopyFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg width="28" height="28" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="2" y="1" width="12" height="14" fill="#15152E"/>
+            <rect x="3" y="2" width="10" height="12" fill="#FFD000"/>
+            <rect x="5" y="4" width="6" height="4" fill="#22D3EE"/>
+            <rect x="5" y="10" width="6" height="4" fill="#FF4D2E"/>
+            <rect x="6" y="5" width="2" height="2" fill="#15152E"/>
+            <rect x="9" y="5" width="2" height="2" fill="#15152E"/>
+          </svg>
+          <span>ATTER<span class="brand-accent">SAP</span></span>
+        </a>
+        <p>Practical AI Quick Wins from $490 for small &amp; mid-size businesses with no IT team.</p>
+        <p class="footer-domain">attersap.com &middot; <a href="mailto:contact@attersap.com">contact@attersap.com</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAVIGATE</h4>
+        <ul>
+          <li><a href="#tools">Power-Ups</a></li>
+          <li><a href="#method">Method</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#score">High Score</a></li>
+          <li><a href="#estimator">$490+ Estimator</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>POWER-UPS</h4>
+        <ul>
+          <li><a href="#tools" data-jump-tool="chatty">Chatty</a></li>
+          <li><a href="#tools" data-jump-tool="docuextract">DocuExtract</a></li>
+          <li><a href="#tools" data-jump-tool="quotecalc">Quote Calc</a></li>
+          <li><a href="#tools" data-jump-tool="privatedocs">Private Docs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>PLUGS INTO</h4>
+        <ul>
+          <li>Gmail</li>
+          <li>Google Sheets</li>
+          <li>QuickBooks &amp; Xero</li>
+          <li>WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span>&copy; 2026 AtterSap. Built for real-world businesses.</span>
+      <a class="px-btn px-btn--white px-btn--sm" href="#top">BACK TO TOP &uarr;</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
